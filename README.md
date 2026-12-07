@@ -78,20 +78,16 @@
 <details>
 <summary>View Midterm Codes</summary>
 <br/>
-<a href="Midterms%20Code/LabTask%201%20-%20Code.JPG">Midterm Lab Task #1 Code</a>
+<a href="Midterms Code/LabTask 1 - Code.JPG">Midterm Lab Task #1 Code</a>
 </details>
 
 ```
 
-</details>
-
-### 🪷 Finals Code
+### 💻 Finals Code
 <details>
-<summary>View Finals Code</summary>
-
-```java
-// Paste finals code here
-```
+<summary>View Midterm Codes</summary>
+<br/>
+<a href="">Midterm Lab Task #1 Code</a>
 
 </details>
 
