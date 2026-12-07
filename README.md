@@ -48,7 +48,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<p align="center"><img src="https://img.shields.io/badge/🧪%20MIDTERM-F5F0E6?style=for-the-badge&labelColor=5A7247" alt="Midterm" /></p>
+<p align="center"><img src="https://img.shields.io/badge/💻%20MIDTERM-F5F0E6?style=for-the-badge&labelColor=5A7247" alt="Midterm" /></p>
 <p>
 🌷 <a href="midterms/Laboratory task 2D - Lumboy, Kate Leyhan C. - ITE104.pdf">Midterm Lab Task #1</a> - Midterm Lab Task 1. Using 2 Dimensional Array<br/><br/>
 🌷 <a href="midterms/Laboratory Task 2 3D - Lumboy, Kate Leyhan C. - ITE104.pdf">Midterm Lab Task #2</a> - Midterm Lab Task 2. Using 3 Dimensional Array<br/><br/>
