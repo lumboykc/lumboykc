@@ -78,16 +78,15 @@
 <details>
 <summary>View Midterm Codes</summary>
 <br/>
-<a href="Midterms Code/LabTask 1 - Code.JPG">Midterm Lab Task #1 Code</a>
+<a href="LabTask%202%20code.JPG">LabTask 2 code.JPG</a><br/>
+<a href="LabTask%203%20code.JPG">LabTask 3 code.JPG</a>
 </details>
-
-```
 
 ### 🎓 Finals Code
 <details>
 <summary>View Finals Codes</summary>
 <br/>
-<a href="Finals%20Code/Final%20Lab%20Task%201%20-%20Code.JPG">Final Lab Task #1 Code</a>
+<a href="#link">Final Lab Task #1 Code</a>
 </details>
 
 <div align="center">
