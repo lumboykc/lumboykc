@@ -54,7 +54,7 @@
 </p>
 </td>
 <td width="50%" valign="top">
-<p align="center"><img src="https://img.shields.io/badge/🎓%20FINALS-F5F0E6?style=for-the-badge&labelColor=5A7247" alt="Finals" /></p>
+<p align="center"><img src="https://img.shields.io/badge/👩‍💻%20FINALS-F5F0E6?style=for-the-badge&labelColor=5A7247" alt="Finals" /></p>
 <p>
 🪷 <a href="#link">Final Lab Task #1</a> - <br/><br/>
 🪷 <a href="#link">Final Lab Task #2</a> - <br/><br/>
@@ -83,7 +83,7 @@
 <a href="Midterms Code/LabTask 3 code.JPG">LabTask 3 code.JPG</a>
 </details>
 
-### 🎓 Finals Code
+### 👩‍💻 Finals Code
 <details>
 <summary>View Finals Codes</summary>
 <br/>
