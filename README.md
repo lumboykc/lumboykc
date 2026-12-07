@@ -17,7 +17,6 @@
 <p><code> "with love always." 🪷</code></p>
 <br/>
 <!-- ABOUT ME SECTION -->
-<!-- ABOUT ME SECTION -->
 <img src="https://img.shields.io/badge/ABOUT%20ME-D9EAD3?style=for-the-badge&labelColor=5A7247&color=D9EAD3" alt="About Me" />
 <br/>
 <h2>Welcome to my space 🍀</h2>
@@ -35,8 +34,7 @@
 <img src="https://img.shields.io/badge/PROGRAMMING%20LANGUAGES-D9EAD3?style=for-the-badge&labelColor=5A7247&color=D9EAD3" alt="Programming Languages" />
 <br/><br/>
 <img src="https://img.shields.io/badge/Java-5C6B5E?style=for-the-badge&logo=openjdk&logoColor=F4E3C1" alt="Java" />
-</p>
-<br/>
+<br/><br/>
 <!-- Sage Green Line -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=D9EAD3&height=3" width="80%" />
 <br/><br/>
@@ -71,11 +69,20 @@
 </tr>
 </table>
 <br/>
+<!-- SOURCE CODE SECTION -->
+<img src="https://img.shields.io/badge/SOURCE%20CODE-D9EAD3?style=for-the-badge&labelColor=5A7247&color=D9EAD3" alt="Source Code" />
+<br/>
+<p>
+  <i>All of my source codes live in my code folder/files—feel free to browse them below:</i>
+</p>
+<p>
+  🌿 <a href="#code-folder-link">All Source Codes Folder</a> — Complete collection of my lab programs<br/>
+  💻 <a href="#lab3dim-link">Lab3dim.java</a> — 3D Array Grades & Averages<br/>
+  💻 <a href="#studentgrademan-link">StudentGradeMan.java</a> — Student Grade Management with Methods
+</p>
+<br/>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=D9EAD3&height=2" width="100%" />
 <br/><br/>
-<p>
-
-</p>
 <!-- Soft Sage Bottom Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=D9EAD3&height=90&section=footer" width="100%" />
 </div>
