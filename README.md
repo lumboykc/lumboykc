@@ -69,25 +69,30 @@
 <br/>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=D9EAD3&height=2" width="100%" />
 <br/><br/>
-<!-- MY CODES SECTION -->
-<img src="https://img.shields.io/badge/MY%20CODES-D9EAD3?style=for-the-badge&labelColor=5A7247&color=D9EAD3" alt="My Codes" />
+<!-- CODES SECTION -->
+<img src="https://img.shields.io/badge/CODES-D9EAD3?style=for-the-badge&labelColor=5A7247&color=D9EAD3" alt="Codes" />
 <br/>
 </div>
 
-### 🌷 Midterm Lab Task #1 — 2D Array
+### 🌷 Midterms Code
+<details>
+<summary>View Midterm Codes</summary>
+
 ```java
-// Paste your Midterm Lab Task #1 code here
+// Paste midterm code here
 ```
 
-### 🌷 Midterm Lab Task #2 — 3D Array (`Lab3dim.java`)
+</details>
+
+### 🪷 Finals Code
+<details>
+<summary>View Finals Code</summary>
+
 ```java
-// Paste your Lab3dim.java code here
+// Paste finals code here
 ```
 
-### 🌷 Midterm Lab Task #3 — Java Methods (`StudentGradeMan.java`)
-```java
-// Paste your StudentGradeMan.java code here
-```
+</details>
 
 <div align="center">
 <br/>
