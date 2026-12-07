@@ -52,8 +52,8 @@
 <p>
 🌷 <a href="midterms/Laboratory task 2D - Lumboy, Kate Leyhan C. - ITE104.pdf">Midterm Lab Task #1</a> - Midterm Lab Task 1. Using 2 Dimensional Array<br/><br/>
 🌷 <a href="midterms/Laboratory Task 2 3D - Lumboy, Kate Leyhan C. - ITE104.pdf">Midterm Lab Task #2</a> - Midterm Lab Task 2. Using 3 Dimensional Array<br/><br/>
-🌷 <a href="midterms/Laboratory Task 3 - 3D - Lumboy, Kate Leyhan C. - ITE104.pdf">Midterm Lab Task #3</a> - <br/><br/>
-🌷 <a href="#link">Midterm Lab Task #4</a> - <br/><br/>
+🌷 <a href="midterms/Laboratory Task 3 - 3D - Lumboy, Kate Leyhan C. - ITE104.pdf">Midterm Lab Task #3</a> - Midterm Lab Task 3. Java Methods<br/><br/>
+🌷 <a href="#link">Midterm Lab Task #4</a> - Midterm Lab Task 4. Recursion & Exceptions<br/><br/>
 🌷 <a href="#link">Midterm Lab Task #5</a> -
 </p>
 </td>
