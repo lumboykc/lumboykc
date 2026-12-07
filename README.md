@@ -83,12 +83,11 @@
 
 ```
 
-### 💻 Finals Code
+### 🎓 Finals Code
 <details>
-<summary>View Midterm Codes</summary>
+<summary>View Finals Codes</summary>
 <br/>
-<a href="">Midterm Lab Task #1 Code</a>
-
+<a href="Finals%20Code/Final%20Lab%20Task%201%20-%20Code.JPG">Final Lab Task #1 Code</a>
 </details>
 
 <div align="center">
