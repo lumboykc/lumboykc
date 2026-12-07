@@ -74,12 +74,13 @@
 <br/>
 </div>
 
-### 🌷 Midterms Code
+### 💻 Midterms Code
 <details>
 <summary>View Midterm Codes</summary>
+<br/>
+<a href="Midterms%20Code/LabTask%201%20-%20Code.JPG">Midterm Lab Task #1 Code</a>
+</details>
 
-```java
-// Midterms Code/LabTask 1 - Code.JPG
 ```
 
 </details>
