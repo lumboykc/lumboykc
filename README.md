@@ -78,7 +78,7 @@
 <details>
 <summary>View Midterm Codes</summary>
 <br/>
-<a href="LabTask%202%20code.JPG">LabTask 2 code.JPG</a><br/>
+<a href="Midterms Code/LabTask 1 - Code.JPG">LabTask 1 code.JPG</a><br/>
 <a href="LabTask%203%20code.JPG">LabTask 3 code.JPG</a>
 </details>
 
