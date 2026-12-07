@@ -79,7 +79,7 @@
 <summary>View Midterm Codes</summary>
 
 ```java
-// Paste midterm code here
+// Midterms Code/LabTask 1 - Code.JPG
 ```
 
 </details>
