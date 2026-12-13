@@ -73,13 +73,14 @@
 <br/>
 </div>
 
-### 💻 Midterms Code 
+### 💻 Midterms Code
 <details>
 <summary>View Midterm Codes</summary>
 <br/>
 <a href="Midterms Code/LabTask 1 - Code.JPG">LabTask 1 code.JPG</a><br/>
 <a href="Midterms Code/LabTask 2 code.JPG">LabTask 2 code.JPG</a><br/>
-<a href="Midterms Code/LabTask 3 code.JPG">LabTask 3 code.JPG</a>
+<a href="Midterms Code/LabTask 3 code.JPG">LabTask 3 code.JPG</a><br/>
+<a href="Midterms Code/Midterm task 4 - Recursion.JPG">LabTask 3 code.JPG</a>
 </details>
 
 ### 👩‍💻 Finals Code
